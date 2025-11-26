@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:latres/pages/blogs_page.dart';
+import 'package:latres/pages/reports_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'login_page.dart';
 import 'news_page.dart';
@@ -207,7 +208,10 @@ class _HomePageState extends State<HomePage> {
               // Card Reports
               GestureDetector(
                 onTap: () {
-                  // TODO: Navigasi ke Reports Page
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const ReportsPage()),
+                  );
                 },
                 child: Card(
                   elevation: 4,
